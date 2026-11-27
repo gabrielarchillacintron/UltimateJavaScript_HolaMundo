@@ -5,22 +5,22 @@ Mis apuntes del curso de Ultimate JavaScript de la academia Hola Mundo de Nicola
 
 ___
 # Indice
-* Introducción [#introducción]
-    * Usos [#usos]
-    * ECMAScript [#ecmascript]
-    * Etiqueta de script [#etiqueta-de-script]
-        * Consol log [#consol-log]
-        * Referenciar [#referenciar]
-* Tipos [#tipos]
-    * Variables [#variables]
-    * Reglas [#reglas]
-    * Tipos de datos [#tipos-de-datos]
-    * Constantes [#constantes]
-    * Tipado Dinámico [#tipado-dinámico]
-    * Objetos [#objetos]
-    * Arrays (Arreglos|Colecciones) [#array-arreglos-colecciones]
-    * Funciones [#funciones]
-        * Argumentos y Parámetros [#argumentos-y-parámetros]
+* [Introducción](#introducción)
+    * [Usos](#usos)
+    * [ECMAScript](#ecmascript)
+    * [Etiqueta de script](#etiqueta-de-script)
+        * [Consol log](#consol-log)
+        * [Referenciar](#referenciar)
+* [Tipos](#tipos)
+    * [Variables](#variables)
+    * [Reglas](#reglas)
+    * [Tipos de datos](#tipos-de-datos)
+    * [Constantes](#constantes)
+    * [Tipado Dinámico](#tipado-dinámico)
+    * [Objetos](#objetos)
+    * [Arrays (Arreglos|Colecciones)](#array-arreglos-colecciones)
+    * [Funciones](#funciones)
+        * [Argumentos y Parámetros](#argumentos-y-parámetros)
 ___
 
 # Introducción
