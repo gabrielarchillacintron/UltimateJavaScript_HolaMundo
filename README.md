@@ -3,6 +3,7 @@ Mis apuntes del curso de Ultimate JavaScript de la academia Hola Mundo de Nicola
 
 [Curso](https://academia.holamundo.io/courses/ultimate-javascript)
 
+___
 # Indice
 * Introducción [#introducción]
     * Usos [#usos]
@@ -20,8 +21,8 @@ Mis apuntes del curso de Ultimate JavaScript de la academia Hola Mundo de Nicola
     * Arrays (Arreglos|Colecciones) [#array-arreglos-colecciones]
     * Funciones [#funciones]
         * Argumentos y Parámetros [#argumentos-y-parámetros]
+___
 
----
 # Introducción
 ## Usos
 * Desarrollo web
