@@ -21,6 +21,17 @@ ___
     * [Arrays (Arreglos|Colecciones)](#array-arreglos-colecciones)
     * [Funciones](#funciones)
         * [Argumentos y Parámetros](#argumentos-y-parámetros)
+* [Operadores](#operadores)
+    * [Expression](#expression)
+    * [Declaration](#declaration)
+    * [Statement](#statement)
+    * [Aritméticos](#aritméticos)
+    * [Asignación](#asignación)
+    * [Comparación](#comparación)
+    * [Lógicos](#lógicos)
+        * [Short-Circuit](#short-circuit)
+    * [Bitwise](#bitwise)
+    * [Ternaire (Ternario)](#ternaire-ternario)
 ___
 
 # Introducción
@@ -200,3 +211,112 @@ console.log(resultado); // 11
 
 console.log(typeof suma); // "function"
 ```
+
+# Operadores
+## Expression
+* Lineas que evaluen en un valor.
+    * Por ejemplo: `2 + 2`, `"Hola" + " Mundo"`, `true && false`, `miFuncion()`
+* Son las unicas con las que se le puede efectuar un console.log directamente.
+## Declaration
+* let
+* const
+* function
+* function*
+* async function
+* async function*
+* class
+* export
+* import
+<br>etc
+
+## Statement
+* if
+* for
+* while
+* do...while
+* switch
+* try...catch
+<br>etc
+
+## Aritméticos
+* `+` Suma
+* `-` Resta
+* `*` Multiplicación
+* `/` División
+* `%` Módulo|Restante de una división
+* `**` Exponente
+* `++` Incremento
+    <br> Incremento prefijo: `++a` se incrementa antes de usar el valor.
+    <br> Incremento sufijo: `a++` se incrementa después de usar el valor.
+* `--` Decremento
+    <br> Decremento prefijo: `--a` se decrementa antes de usar el valor.
+    <br> Decremento sufijo: `a--` se decrementa después de usar el valor.
+
+
+## Asignación
+* `=` Asignación
+* `+=` Asignación con suma
+* `-=` Asignación con resta
+* `*=` Asignación con multiplicación
+* `/=` Asignación con división
+* `%=` Asignación con módulo
+* `**=` Asignación con exponente
+
+
+## Comparación
+* `==` Igualdad
+    <br>Comprueba Valor sin importar el tipo.
+* `===` Igualdad estricta <b>(Preferible)</b>
+    <br>Comprueba Valor y tipo.
+* `!=` Desigualdad
+    <br>Comprueba Valor sin importar el tipo.
+* `!==` Desigualdad estricta <b>(Preferible)</b>
+    <br>Comprueba Valor y tipo.
+* `>` Mayor que
+* `<` Menor que
+* `>=` Mayor o igual que
+* `<=` Menor o igual que
+
+## Lógicos
+* `&&` AND lógico
+* `||` OR lógico
+* `!` NOT lógico
+### Short-circuit
+* `&&` Devuelve el <b>último valor evaluado</b> si todos son verdaderos.
+* `||` Devuelove el <b>primer elemento verdadero</b>.
+
+| Falsy     | Descripción          |
+|-----------|----------------------|
+| false     | Valor booleano falso |
+| 0         | Número cero          |
+| ''        | Cadena vacía         |
+| null      | Valor nulo           |
+| undefined | Valor no definido    |
+| NaN       | Not a Number         |
+
+## Bitwise
+* `&` AND a nivel de bits
+    <br> Escribe siempre y cuando ambos bits del byte tengan un 1.
+    <br> 1 & 3 = 
+    <br> 00000001
+    <br> 00000011
+    <br> =
+    <br> 00000001 = 1
+
+* `|` OR a nivel de bits
+    <br> Escribe siempre y cuando al menos un bit del byte tenga un 1.
+    <br> 1 | 3 = 
+    <br> 00000001
+    <br> 00000011
+    <br> =
+    <br> 00000011 = 3
+    <br> --------
+    <br> 1 | 4 = 
+    <br> 00000001
+    <br> 00000100
+    <br> =
+    <br> 00000101 = 5
+
+## Ternaire (Ternario)
+* `condición ? expr1 : expr2`
+    <br> Si la condición es verdadera, se evalúa `expr1`, de lo contrario se evalúa `expr2`.
