@@ -320,3 +320,82 @@ console.log(typeof suma); // "function"
 ## Ternaire (Ternario)
 * `condición ? expr1 : expr2`
     <br> Si la condición es verdadera, se evalúa `expr1`, de lo contrario se evalúa `expr2`.
+
+# Control de Flujo
+## If
+Estructura:
+```javascript
+if(condición){
+    // expresión
+}
+```
+## Else
+Estructura:
+```javascript
+if(condición){
+    // expresión
+} else if (condición) {
+    // expresión alternativa
+} else {
+    // expresión alternativa
+}
+```
+
+## While
+Estructura:
+```javascript
+while(condición){
+    // expresión
+}
+```
+
+## Do...While
+Estructura:
+```javascript
+do {
+    // expresión
+} while(condición);
+```
+Ejecuta y luego comprueba la condición.
+
+## For
+Estructura:
+```javascript
+for(inicialización; condición; incremento|terminación){
+    // expresión
+}
+```
+## For...Of
+Estructura:
+```javascript
+for(elemento of colección){
+    // expresión
+}
+```
+## For...In
+Estructura:
+```javascript
+for(clave in objeto){
+    // expresión
+}
+```
+>[!WARNING]
+>No utilizar para acceder a elementos de un array.
+
+## Continue y Break
+* `continue` Salta a la siguiente iteración del bucle. Vuelve a realizar la comprobación de la condición del bucle.
+* `break` Termina el bucle actual.
+## Switch
+Estructura:
+```javascript
+switch(expresión){
+    case valor1:
+        // expresión
+        break;
+    case valor2:
+        // expresión
+        break;
+    default:
+        // expresión por defecto
+}
+```
