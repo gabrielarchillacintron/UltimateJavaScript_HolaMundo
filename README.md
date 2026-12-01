@@ -18,7 +18,7 @@ ___
     * [Constantes](#constantes)
     * [Tipado Dinámico](#tipado-dinámico)
     * [Objetos](#objetos)
-    * [Arrays (Arreglos|Colecciones)](#array-arreglos-colecciones)
+    * [Arrays](#arrays)
     * [Funciones](#funciones)
         * [Argumentos y Parámetros](#argumentos-y-parámetros)
 * [Operadores](#operadores)
@@ -156,7 +156,7 @@ Esto es un ejemplo de un <b>objeto literal</b>.
 >[!NOTE]
 > Se usa mucho `objeto.propiedad` pero se prefiere `objeto["propiedad"]`, ya que funciona para pasarle propiedades dinámicas.
 
-## Arrays (Arreglos|Colecciones)
+## Arrays
 Listado: <br>
 Ejemplo:
 <br>

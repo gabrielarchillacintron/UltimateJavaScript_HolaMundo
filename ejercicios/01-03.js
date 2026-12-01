@@ -113,3 +113,146 @@ let numeros = getMenorMayor(array)
 console.log('Ejercicio 5 = ', numeros)
 
 ///////////////////////////////////////////////////////////////
+
+// 6
+
+/**
+ * Devuelve cantidad de numeros positivos de un array
+ */
+
+function cuantosPositivos(arr) {
+    let count = 0
+    for (let numero of arr) {
+        if (numero > 0){
+            count++
+        }
+    }
+    return count
+}
+
+array = [2, 5, 7, 15, -5, -100, 55]
+resultado = cuantosPositivos(array)
+console.log('Ejercicio 6 = ', resultado)
+
+///////////////////////////////////////////////////////////////
+
+// 7
+
+/**
+ * Devuelve el precio del producto mas impuestos
+ */
+
+function precioCompleto(precio, impuesto) {
+    impuestonumerico = Number((precio * impuesto).toFixed(2))
+    // Este método de redondeo lo busqué
+    return (precio + impuestonumerico)
+}
+
+resultado = precioCompleto(19.90, 0.15)
+console.log('Ejercicio 7 = ', resultado)
+
+///////////////////////////////////////////////////////////////
+
+// 8
+
+/**'
+ * Toma un array de objetos y devuelve un array de pares
+ */
+
+function toPairs(arr) {
+    let pares = []
+    // let count = 1
+    // for (let obj of arr){
+    //     pares.push(count, obj)
+    //     count++
+    // }
+    // return pares Mal!!!
+
+    for (idx in arr){
+        let elemento = arr[idx]
+        pares[idx] = [elemento.id, elemento]
+    }
+    return pares
+}
+
+array = [{
+    id: 1,
+    name: 'Nicolas',
+}, {
+    id: 2,
+    name: 'Felipe',
+}, {
+    id: 3,
+    name: 'Chanchito',
+}]
+
+resultado = toPairs(array)
+console.log('Ejercicio 8 = ', resultado)
+
+// let pares = [
+//     [1, { id: 1, name: "Nicolas"}],
+//     [2, { id: 2, name: "Felipe"}],
+//     [3, { id: 3, name: "Chanchito"}],
+// ]
+
+///////////////////////////////////////////////////////////////
+
+// 9
+
+/**
+ * Devuelve un array de objetos en base a pares
+ */
+
+function toCollection(arr) {
+    let collection = []
+    for (idx in arr) {
+        let elemento = arr[idx]
+        collection[idx] = elemento[1]
+        collection[idx].id = elemento[0]
+    }
+    return collection
+}
+
+let pares = [
+    [1, { name: "Nicolas"}],
+    [2, { name: "Felipe"}],
+    [3, { name: "Chanchito"}],
+]
+
+resultado = toCollection(pares)
+console.log('Ejercicio 9 = ', resultado)
+
+// array = [{
+//     id: 1,
+//     name: 'Nicolas',
+// }, {
+//     id: 2,
+//     name: 'Felipe',
+// }, {
+//     id: 3,
+//     name: 'Chanchito',
+// }]
+
+///////////////////////////////////////////////////////////////
+
+// 10
+
+/**
+ * Crear array de longitud N, y que sus elementos sean numeros de 1 hasta N.
+ */
+
+function crearArray(n) {
+    let arr = []
+    if (n <= 0){
+        return arr
+    }
+    for (let i = 0; i < n; i++) {
+        arr[i] = i + 1;
+    }
+    return arr
+}
+
+let longitud = 7
+resultado = crearArray(longitud)
+console.log('Ejercicio 10 = ', resultado)
+
