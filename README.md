@@ -32,6 +32,21 @@ ___
         * [Short-Circuit](#short-circuit)
     * [Bitwise](#bitwise)
     * [Ternaire (Ternario)](#ternaire-ternario)
+* [Control de Flujo](#control-de-flujo)
+    * [If](#if)
+    * [Else](#else)
+    * [While](#while)
+    * [Do While](#do-while)
+    * [For](#for)
+    * [For Of](#for-of)
+    * [For In](#for-in)
+    * [Continue y Break](#continue-y-break)
+    * [Switch](#switch)
+* [Objetos](#objetos)
+    * [Dinamico](#dinamico)
+    * [Factory Function](#factory-function)
+    * [Constructor](#constructor)
+    * [Atajos Constructores](#atajos-constructores)
 ___
 
 # Introducción
@@ -349,7 +364,7 @@ while(condición){
 }
 ```
 
-## Do...While
+## Do While
 Estructura:
 ```javascript
 do {
@@ -365,14 +380,14 @@ for(inicialización; condición; incremento|terminación){
     // expresión
 }
 ```
-## For...Of
+## For Of
 Estructura:
 ```javascript
 for(elemento of colección){
     // expresión
 }
 ```
-## For...In
+## For In
 Estructura:
 ```javascript
 for(clave in objeto){
@@ -398,4 +413,80 @@ switch(expresión){
     default:
         // expresión por defecto
 }
+```
+
+# Objetos
+Estructura:
+```javascript
+let user = {
+     email : 'nico@holamundo.io',
+     name : 'Nicolas',
+     direccion : {
+        calle: 'Queen st',
+        numero: 15,
+    },
+    active: true,
+    recuperarClave: function (){
+        console.log('Recuperando clave...')
+    },
+};
+```
+Los objetos pueden contener <b>funciones anonimas.</b>
+
+## Dinamico
+El hacer constante un objeto solo restringe a que se mantenga siendo un objeto, pero no impide que sus propiedades sean modificadas. 
+* `Object.freeze(objeto)` Impide que se puedan modificar las propiedades del objeto. <br>
+`const user = Object.freeze({});`
+* `Object.seal(objeto)` Impide que se puedan agregar o eliminar propiedades del objeto, pero permite modificar las existentes.
+<br>
+`const user = Object.seal({});`
+
+## Factory Function
+Estructura:
+```javascript
+function createUser(email, name){
+    return {
+        email,
+        name,
+        active: true,
+        recuperarClave: function (){ // metodo
+            console.log('Recuperando clave...')
+        }
+    };
+}
+const user = createUser('nico@holamundo.io', 'Nicolas');
+console.log(user);
+```
+
+## Constructor
+Estructura:
+```javascript
+function User(email, name){
+    this.email = email;
+    this.name = name;
+    this.active = true;
+    this.recuperarClave = function (){ // metodo
+        console.log('Recuperando clave...')
+    }
+}
+const user = new User('nico@holamundo.io', 'Nicolas');
+console.log(user);
+```
+
+## Atajos Constructores
+* `new Object()` Crea un nuevo objeto vacío.
+* `new Array()` Crea un nuevo array vacío.
+* `new String()` Crea un nuevo objeto String.
+* `new Number()` Crea un nuevo objeto Number.
+* `new Boolean()` Crea un nuevo objeto Boolean.
+
+Sus typeof devuelve 'object' en todos los casos. Estos se comportan distinto a los literales primitivos correspondientes. Los literarios pueden llegar a ser evaluados mientras que los objetos creados con los constructores no. <br>
+Ejemplo:
+```javascript
+const s1 = '1 + 1';
+const s2 = new String('1 + 1');
+
+console.log(eval(s1)); // 2
+console.log(eval(s2)); // [String: '1 + 1']
+console.log(s2.valueOf()); // '1 + 1'
 ```
