@@ -1,5 +1,7 @@
 # Ultimate JavaScript | Hola Mundo
-Mis apuntes del curso de Ultimate JavaScript de la academia Hola Mundo de Nicolas Schurmann
+**Mis apuntes del curso de Ultimate JavaScript de la academia Hola Mundo de Nicolas Schurmann**
+
+![Imagen del curso Ultimate JavaScript Hola Mundo](/images/imagen_curso.jpg)
 
 [Curso](https://academia.holamundo.io/courses/ultimate-javascript)
 
